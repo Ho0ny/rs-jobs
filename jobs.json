@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRun": "2026-11-26T18:10",
-    "added": 21,
-    "checked": 40,
-    "note": "11/26 수동 업데이트: 공공·민간·연구사·2027 채용예정 반영"
+    "lastRun": "2026-12-01T14:33",
+    "added": 2,
+    "checked": 16,
+    "note": "한화·KAI·KARI·KOPRI(SPA) 미확인, 지오스토리 마감 연장"
   },
   "postings": [
     {
@@ -371,16 +371,16 @@
       "position": "국방 지오매틱스·위성/항공 영상분석 (라이다·측량 포함)",
       "employment": "정규직",
       "education": "학력무관, 경력",
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-27",
       "posted": "2026-11-03",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55465236",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692299",
       "keywords": [
         "위성",
         "LiDAR",
         "공간정보",
         "측량"
       ],
-      "note": "서울 강서구",
+      "note": "서울 강서구, 재게시로 마감 12.27 연장",
       "verified": true,
       "addedAt": "2026-11-10T15:30"
     },
@@ -925,6 +925,42 @@
       "note": "11/17 마감됐던 공고의 재공고. 박사 필요",
       "verified": true,
       "addedAt": "2026-11-26T18:10"
+    },
+    {
+      "id": "auri-2026-12-wichok-spatialai",
+      "org": "건축공간연구원",
+      "orgGroup": "국토·공간",
+      "title": "건축공간연구원 위촉직 모집",
+      "position": "위촉연구원 – 공간AI·빅데이터본부 (육아휴직 대체, 1명)",
+      "employment": "계약직",
+      "education": "석사 학위 소지자 (건축·도시·조경 전공 우대)",
+      "deadline": "2026-12-14",
+      "posted": "2026-11-27",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=307529",
+      "keywords": [
+        "공간정보"
+      ],
+      "note": "세종 근무, 접수 recruit.auri.re.kr, 12.14(월) 14:00 마감",
+      "verified": true,
+      "addedAt": "2026-12-01T14:33"
+    },
+    {
+      "id": "kasi-2027a-postdoc",
+      "org": "천문연",
+      "orgGroup": "기상·천문",
+      "title": "2027년 상반기 박사후연구원 채용공고(Announcement for 2027A Postdoctoral Researcher Position)",
+      "position": "박사후연구원 (세부 연구분야는 공고문 확인)",
+      "employment": "박사후연구원",
+      "education": "박사",
+      "deadline": "2026-12-22",
+      "posted": "2026-12-01",
+      "url": "https://www.kasi.re.kr/kor/post/recruitNotice/32516",
+      "keywords": [
+        "위성"
+      ],
+      "note": "접수 kasi.fairy.im/announcement/detail/34, 12.22 15:00 마감",
+      "verified": true,
+      "addedAt": "2026-12-01T14:33"
     }
   ]
 }
