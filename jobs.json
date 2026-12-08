@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRun": "2026-12-08T09:59",
-    "added": 6,
-    "checked": 17,
-    "note": "한화·KAI·KARI·KOPRI(SPA) 미확인, K-water위성연 공고 마감"
+    "lastRun": "2026-12-09T08:11",
+    "added": 2,
+    "checked": 5,
+    "note": "KARI·KIOST·KOPRI·한화·KAI(SPA) 미확인, 대한원격탐사학회 오류"
   },
   "postings": [
     {
@@ -1075,6 +1075,48 @@
       "note": "전주·완주. 접수 12.9~12.11 이메일. 농업환경·위성 분야 포함 여부 첨부 확인 필요",
       "verified": true,
       "addedAt": "2026-12-08T09:59"
+    },
+    {
+      "id": "dongjin-2026-12-geo",
+      "org": "동진이엔시",
+      "orgGroup": "민간기업",
+      "title": "[대구/정규직]  공간정보산업부 신입 및 경력자 채용",
+      "position": "GNSS·드론(LiDAR·사진측량) 측량, 수치지도·GIS·지하시설물 DB 구축",
+      "employment": "정규직",
+      "education": "초대졸 이상, 측량·지도제작·정보처리 자격 1개 이상 필수",
+      "deadline": "2027-02-01",
+      "posted": "2026-12-03",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746676",
+      "keywords": [
+        "드론",
+        "LiDAR",
+        "측량",
+        "GIS",
+        "공간정보"
+      ],
+      "note": "대구 북구. 석사 요건 아님, 측량 자격증 필수",
+      "verified": true,
+      "addedAt": "2026-12-09T08:11"
+    },
+    {
+      "id": "earthwave-2027-ocean",
+      "org": "어스웨이브",
+      "orgGroup": "민간기업",
+      "title": "[(주)어스웨이브] 경영지원부 및 해양사업부 정규직 채용",
+      "position": "해양사업부: 수로측량·해양지구물리조사, 자료처리·성과물 작성",
+      "employment": "정규직",
+      "education": "대졸(4년) 이상, 신입 가능",
+      "deadline": "2027-01-01",
+      "posted": "2026-12-02",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734565",
+      "keywords": [
+        "측량",
+        "해양환경",
+        "GIS"
+      ],
+      "note": "대전 대덕구, 연봉 3,200만. 석사 요건 아님. CAD·GIS 우대",
+      "verified": true,
+      "addedAt": "2026-12-09T08:11"
     }
   ]
 }
