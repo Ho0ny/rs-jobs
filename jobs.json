@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRun": "2026-12-01T14:33",
-    "added": 2,
-    "checked": 16,
-    "note": "한화·KAI·KARI·KOPRI(SPA) 미확인, 지오스토리 마감 연장"
+    "lastRun": "2026-12-08T09:59",
+    "added": 6,
+    "checked": 17,
+    "note": "한화·KAI·KARI·KOPRI(SPA) 미확인, K-water위성연 공고 마감"
   },
   "postings": [
     {
@@ -524,13 +524,13 @@
       "position": "위성 지상국·SW 분야 신입/경력",
       "employment": "정규직",
       "education": "초대졸 이상, 신입·경력",
-      "deadline": "2026-12-06",
+      "deadline": "2027-01-05",
       "posted": "2026-11-06",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55506496",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772965",
       "keywords": [
         "위성"
       ],
-      "note": "세종. 위성 지상체 기업",
+      "note": "세종. 위성 지상체 기업. 재게시로 마감 1.5 연장",
       "verified": true,
       "addedAt": "2026-11-10T15:30"
     },
@@ -654,14 +654,14 @@
       "position": "공간정보 AI 설계 및 시맨틱 모델링 (경력)",
       "employment": "경력직",
       "education": "학력무관",
-      "deadline": "2026-11-27",
+      "deadline": "2026-12-27",
       "posted": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55412540",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692328",
       "keywords": [
         "공간정보",
         "GIS"
       ],
-      "note": "사람인 공고. 상세요강은 이미지로 확인 필요",
+      "note": "사람인 재게시로 마감 12.27 연장",
       "verified": true,
       "addedAt": "2026-11-16T15:21"
     },
@@ -961,6 +961,120 @@
       "note": "접수 kasi.fairy.im/announcement/detail/34, 12.22 15:00 마감",
       "verified": true,
       "addedAt": "2026-12-01T14:33"
+    },
+    {
+      "id": "lumir-2026-12-insar",
+      "org": "루미르",
+      "orgGroup": "민간기업",
+      "title": "인공위성기업 [루미르] SAR 영상처리 알고리즘 엔지니어 (InSAR)",
+      "position": "SAR 영상처리·InSAR 알고리즘 개발",
+      "employment": "정규직",
+      "education": "박사졸업, 경력무관",
+      "deadline": "",
+      "posted": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775895",
+      "keywords": [
+        "SAR",
+        "InSAR",
+        "위성"
+      ],
+      "note": "상시채용. SAR 위성(LumirX) 개발사",
+      "verified": true,
+      "addedAt": "2026-12-08T09:59"
+    },
+    {
+      "id": "contec-2026-12-calval",
+      "org": "컨텍",
+      "orgGroup": "민간기업",
+      "title": "위성영상처리 검보정 알고리즘 개발자 채용",
+      "position": "위성영상 검보정(Cal/Val) 알고리즘 개발",
+      "employment": "정규직",
+      "education": "대졸(4년) 이상, 경력무관",
+      "deadline": "2026-12-20",
+      "posted": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773460",
+      "keywords": [
+        "위성",
+        "원격탐사"
+      ],
+      "note": "사람인·컨텍 채용사이트 모두 게시 확인",
+      "verified": true,
+      "addedAt": "2026-12-08T09:59"
+    },
+    {
+      "id": "cmworld-2026-12-gis-research",
+      "org": "씨엠월드",
+      "orgGroup": "민간기업",
+      "title": "[전문연구요원] GIS·디지털트윈 연구과제 수행 담당자",
+      "position": "GIS·디지털트윈 연구과제 수행 (전문연구요원)",
+      "employment": "정규직",
+      "education": "석사졸업 이상",
+      "deadline": "2027-01-31",
+      "posted": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775528",
+      "keywords": [
+        "GIS",
+        "공간정보"
+      ],
+      "note": "전문연구요원 가능. 연봉 4,000만원",
+      "verified": true,
+      "addedAt": "2026-12-08T09:59"
+    },
+    {
+      "id": "cmworld-2026-12-gis-dev",
+      "org": "씨엠월드",
+      "orgGroup": "민간기업",
+      "title": "[전문연구요원] GIS·디지털트윈 연구과제 SW 개발자",
+      "position": "GIS·디지털트윈 연구과제 SW 개발 (전문연구요원)",
+      "employment": "정규직",
+      "education": "석사졸업 이상",
+      "deadline": "2026-12-31",
+      "posted": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775640",
+      "keywords": [
+        "GIS",
+        "공간정보"
+      ],
+      "note": "전문연구요원 가능. 연봉 4,000만원",
+      "verified": true,
+      "addedAt": "2026-12-08T09:59"
+    },
+    {
+      "id": "siqms-2026-5th-gigan",
+      "org": "공간정보품질관리원",
+      "orgGroup": "국토·공간",
+      "title": "공간정보품질관리원 2026년 제5차 채용 공고(기간제,장애인,휴직대체)",
+      "position": "공간정보 분야 기간제 (측량및지형공간정보·지적 등 자격)",
+      "employment": "계약직",
+      "education": "학력무관, 측량 관련 자격 필요",
+      "deadline": "2026-12-21",
+      "posted": "2026-12-07",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=307896",
+      "keywords": [
+        "공간정보",
+        "측량"
+      ],
+      "note": "서울·경기, 16명(전 분야), 휴직대체 포함",
+      "verified": true,
+      "addedAt": "2026-12-08T09:59"
+    },
+    {
+      "id": "naas-2027-1-postdoc",
+      "org": "국립농업과학원",
+      "orgGroup": "농림·환경",
+      "title": "2027년도 제1차 국립농업과학원 전문연구원(박사후,기간제) 채용 공고",
+      "position": "전문연구원(박사후) 23명 — 세부 분야는 공고문 확인",
+      "employment": "박사후연구원",
+      "education": "관련분야 박사학위 취득(예정)자",
+      "deadline": "2026-12-11",
+      "posted": "2026-12-04",
+      "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401346&searchJobsecode=020&selMenuNo=400&menuNo=400",
+      "keywords": [
+        "원격탐사"
+      ],
+      "note": "전주·완주. 접수 12.9~12.11 이메일. 농업환경·위성 분야 포함 여부 첨부 확인 필요",
+      "verified": true,
+      "addedAt": "2026-12-08T09:59"
     }
   ]
 }
