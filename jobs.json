@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRun": "2026-12-09T08:11",
-    "added": 2,
-    "checked": 5,
-    "note": "KARI·KIOST·KOPRI·한화·KAI(SPA) 미확인, 대한원격탐사학회 오류"
+    "lastRun": "2026-12-10T10:05",
+    "added": 7,
+    "checked": 24,
+    "note": "한국기상학회 접속 불가, KAI 11월 경력 공고는 첨부 PDF 확인 필요"
   },
   "postings": [
     {
@@ -352,14 +352,14 @@
       "position": "SAR/레이다 시스템·알고리즘 개발",
       "employment": "정규직",
       "education": "대졸 이상, 경력 3~7년",
-      "deadline": "2026-11-13",
+      "deadline": "2026-12-11",
       "posted": "2026-10-23",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378995",
       "keywords": [
         "SAR",
         "위성"
       ],
-      "note": "성남 분당. 경력직",
+      "note": "성남 분당. 경력직. 마감 12.11로 연장",
       "verified": true,
       "addedAt": "2026-11-10T15:30"
     },
@@ -394,12 +394,12 @@
       "education": "대졸 이상, 경력 3~20년",
       "deadline": "",
       "posted": "2026-11-06",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55630682",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753464",
       "keywords": [
         "SAR",
         "위성"
       ],
-      "note": "상시채용. 용인 수지. SAR 위성(LumirX) 개발사",
+      "note": "상시채용(사람인 재게시). 용인 수지. SAR 위성(LumirX) 개발사",
       "verified": true,
       "addedAt": "2026-11-10T15:30"
     },
@@ -673,7 +673,7 @@
       "position": "기술개발센터 측량·GIS 엔지니어 (경력 3년 이상)",
       "employment": "경력직",
       "education": "대졸(4년) 이상",
-      "deadline": "2026-11-19",
+      "deadline": "2026-12-19",
       "posted": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55337367",
       "keywords": [
@@ -681,7 +681,7 @@
         "GIS",
         "공간정보"
       ],
-      "note": "사람인 공고. 마감 임박",
+      "note": "사람인 공고. 마감 12.19로 연장",
       "verified": true,
       "addedAt": "2026-11-16T15:21"
     },
@@ -1117,6 +1117,146 @@
       "note": "대전 대덕구, 연봉 3,200만. 석사 요건 아님. CAD·GIS 우대",
       "verified": true,
       "addedAt": "2026-12-09T08:11"
+    },
+    {
+      "id": "telepix-2026-12-sar",
+      "org": "텔레픽스",
+      "orgGroup": "민간기업",
+      "title": "SAR Research Scientist",
+      "position": "SAR 영상처리·InSAR/PolSAR 분석 기술, 변화탐지·AI 탐지 모델 연구",
+      "employment": "정규직",
+      "education": "석사 이상(졸업예정자 가능), 신입 가능",
+      "deadline": "",
+      "posted": "2026-12-09",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797015",
+      "keywords": [
+        "SAR",
+        "InSAR",
+        "위성",
+        "원격탐사"
+      ],
+      "note": "채용시 마감. 서울 여의도. 홈페이지(telepix.ninehire.site) 지원",
+      "verified": true,
+      "addedAt": "2026-12-10T10:05"
+    },
+    {
+      "id": "kamco-2026-11-gis",
+      "org": "한국자산관리공사",
+      "orgGroup": "국토·공간",
+      "title": "2026년도 한국자산관리공사 정규직 및 전문계약직 채용공고",
+      "position": "공간정보(GIS) 분야 경력직",
+      "employment": "정규직/전문계약직",
+      "education": "공간정보(GIS 등) 관련 실무경력 3년 이상",
+      "deadline": "2026-12-11",
+      "posted": "2026-11-27",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=307550",
+      "keywords": [
+        "공간정보",
+        "GIS"
+      ],
+      "note": "마감 임박(12/11). 경력 3년 필수. GIS 분야 고용형태는 공고문 확인. 접수 kamco.saramin.co.kr",
+      "verified": true,
+      "addedAt": "2026-12-10T10:05"
+    },
+    {
+      "id": "kmit-2026-12-ocean",
+      "org": "해양정보기술",
+      "orgGroup": "민간기업",
+      "title": "해양 분야 직원 채용",
+      "position": "해양 관측·예측, 자료 분석, 위성 분야",
+      "employment": "정규직",
+      "education": "학사 이상, 신입·경력무관(졸업예정 포함)",
+      "deadline": "2026-12-31",
+      "posted": "2026-12-07",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774489",
+      "keywords": [
+        "위성",
+        "해양환경",
+        "GIS",
+        "측량"
+      ],
+      "note": "서울 금천구/부산 동구. 해양·측지·GIS 전공, GIS S/W 유경험자 우대",
+      "verified": true,
+      "addedAt": "2026-12-10T10:05"
+    },
+    {
+      "id": "ust21-2026-12-ocean",
+      "org": "유에스티21",
+      "orgGroup": "민간기업",
+      "title": "(주)유에스티21 해양물리탐사 및 해양관측 신입/경력 채용",
+      "position": "해양물리탐사·수로측량·해양관측, GIS 공간정보 구축·분석",
+      "employment": "정규직",
+      "education": "초대졸 이상, 신입·경력",
+      "deadline": "2026-12-14",
+      "posted": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55630753",
+      "keywords": [
+        "해양환경",
+        "측량",
+        "GIS",
+        "공간정보"
+      ],
+      "note": "인천 송도. 마감 12/14. 석사 요건 아님, 현장조사 포함",
+      "verified": true,
+      "addedAt": "2026-12-10T10:05"
+    },
+    {
+      "id": "cway7-2026-12-ocean-gis",
+      "org": "씨웨이7",
+      "orgGroup": "민간기업",
+      "title": "(주)씨웨이7 신입 · 경력사원 채용(공간파트) / GIS",
+      "position": "해양공간데이터 가공, 항해용 해도 제작, 차세대 수로정보 표준 연구",
+      "employment": "정규직",
+      "education": "초대졸 이상, 해양·측량 관련 자격증 필수",
+      "deadline": "2026-12-31",
+      "posted": "2026-11-27",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55684354",
+      "keywords": [
+        "해양환경",
+        "공간정보",
+        "GIS"
+      ],
+      "note": "인천 송도. 관련 자격증 소지 필수, 석사 요건 아님",
+      "verified": true,
+      "addedAt": "2026-12-10T10:05"
+    },
+    {
+      "id": "wiro-2026-12-gis-db",
+      "org": "위로",
+      "orgGroup": "민간기업",
+      "title": "[공간정보 전문기업] GIS·공간DB 구축 경력직 채용(과장~부장)",
+      "position": "도시계획·국토이용 공간DB 구축, 토지적성평가·재해취약성 공간분석",
+      "employment": "정규직",
+      "education": "학력무관, 관련 경력 5년 이상",
+      "deadline": "2027-01-08",
+      "posted": "2026-12-09",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792470",
+      "keywords": [
+        "GIS",
+        "공간정보"
+      ],
+      "note": "서울 금천구. 경력 5년 필수",
+      "verified": true,
+      "addedAt": "2026-12-10T10:05"
+    },
+    {
+      "id": "hepi-2027-1h-researcher",
+      "org": "역사문화환경정책연구원",
+      "orgGroup": "민간기업",
+      "title": "2027년 상반기 정기 연구원 공개채용 (신입/경력)",
+      "position": "연구원: GIS 콘텐츠 구축·분석, 국가유산 정책연구",
+      "employment": "정규직/계약직",
+      "education": "학력무관, 공간정보(GIS)·도시·조경 등 전공",
+      "deadline": "2026-12-31",
+      "posted": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714705",
+      "keywords": [
+        "GIS",
+        "공간정보"
+      ],
+      "note": "경기 광명. 재단법인. GIS는 모집 전공 중 하나이며 석사 요건 아님",
+      "verified": true,
+      "addedAt": "2026-12-10T10:05"
     }
   ]
 }
