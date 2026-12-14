@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRun": "2026-12-11T09:39",
-    "added": 1,
-    "checked": 25,
-    "note": "K-water 채용 사이트 접속 불가(학회 게시판으로 대체 확인)"
+    "lastRun": "2026-12-14T14:56",
+    "added": 2,
+    "checked": 7,
+    "note": "대한원격탐사학회 접속 불가, 나라일터 12/10 이후만 확인"
   },
   "postings": [
     {
@@ -352,14 +352,14 @@
       "position": "SAR/레이다 시스템·알고리즘 개발",
       "employment": "정규직",
       "education": "대졸 이상, 경력 3~7년",
-      "deadline": "2026-12-11",
+      "deadline": "2027-01-04",
       "posted": "2026-10-23",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378995",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830293",
       "keywords": [
         "SAR",
         "위성"
       ],
-      "note": "성남 분당. 경력직. 마감 12.11로 연장",
+      "note": "성남 분당. 경력직. 재게시로 마감 2027.1.4 연장",
       "verified": true,
       "addedAt": "2026-11-10T15:30"
     },
@@ -934,13 +934,13 @@
       "position": "위촉연구원 – 공간AI·빅데이터본부 (육아휴직 대체, 1명)",
       "employment": "계약직",
       "education": "석사 학위 소지자 (건축·도시·조경 전공 우대)",
-      "deadline": "2026-12-14",
+      "deadline": "2026-12-28",
       "posted": "2026-11-27",
-      "url": "https://job.alio.go.kr/recruitview.do?idx=307529",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308022",
       "keywords": [
         "공간정보"
       ],
-      "note": "세종 근무, 접수 recruit.auri.re.kr, 12.14(월) 14:00 마감",
+      "note": "재공고(12.11~12.28 14:00). 세종 근무, 접수 recruit.auri.re.kr",
       "verified": true,
       "addedAt": "2026-12-01T14:33"
     },
@@ -1280,6 +1280,46 @@
       "note": "경기 김포. 1명, 수습 3개월. 석사 요건 아님, 자격증 2종 요구",
       "verified": true,
       "addedAt": "2026-12-11T09:39"
+    },
+    {
+      "id": "landocean-2027-01-hydro",
+      "org": "국토해양환경기술단",
+      "orgGroup": "민간기업",
+      "title": "해양조사 측량분야 직원채용",
+      "position": "해양조사(수로측량·해저면영상조사·무인항공측량), 해양물리탐사 결과 분석·보고서",
+      "employment": "정규직",
+      "education": "고졸 이상, 경력무관 (해양조사 관련 자격·경력 우대)",
+      "deadline": "2027-01-09",
+      "posted": "2026-12-10",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810129",
+      "keywords": [
+        "측량",
+        "해양환경",
+        "드론"
+      ],
+      "note": "경기 근무, 수습 3개월. 석사 요건 아님",
+      "verified": true,
+      "addedAt": "2026-12-14T14:55"
+    },
+    {
+      "id": "telepix-2027-winter-fellow-spaceai",
+      "org": "텔레픽스",
+      "orgGroup": "민간기업",
+      "title": "2027 동계 펠로십 : Space AI 트랙",
+      "position": "위성영상 시공간 변화탐지·우주상황인식·위성탑재 AI 연구 (8주 펠로십)",
+      "employment": "펠로십(인턴)",
+      "education": "학력무관, 경력무관",
+      "deadline": "2026-12-20",
+      "posted": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55823813",
+      "keywords": [
+        "위성",
+        "원격탐사",
+        "GIS"
+      ],
+      "note": "연구지원금 최대 500만원, RS·GIS 경험 우대, 정규직 Fast Track. 서울 여의도",
+      "verified": true,
+      "addedAt": "2026-12-14T14:55"
     }
   ]
 }
