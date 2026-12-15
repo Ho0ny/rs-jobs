@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRun": "2026-12-14T14:56",
-    "added": 2,
-    "checked": 7,
-    "note": "대한원격탐사학회 접속 불가, 나라일터 12/10 이후만 확인"
+    "lastRun": "2026-12-15T14:50",
+    "added": 3,
+    "checked": 24,
+    "note": "한국기상학회 접속 불가(인증서 오류)"
   },
   "postings": [
     {
@@ -394,7 +394,7 @@
       "education": "대졸 이상, 경력 3~20년",
       "deadline": "",
       "posted": "2026-11-06",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753464",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817237",
       "keywords": [
         "SAR",
         "위성"
@@ -972,13 +972,13 @@
       "education": "박사졸업, 경력무관",
       "deadline": "",
       "posted": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775895",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817248",
       "keywords": [
         "SAR",
         "InSAR",
         "위성"
       ],
-      "note": "상시채용. SAR 위성(LumirX) 개발사",
+      "note": "상시채용(사람인 재게시). SAR 위성(LumirX) 개발사",
       "verified": true,
       "addedAt": "2026-12-08T09:59"
     },
@@ -1320,6 +1320,62 @@
       "note": "연구지원금 최대 500만원, RS·GIS 경험 우대, 정규직 Fast Track. 서울 여의도",
       "verified": true,
       "addedAt": "2026-12-14T14:55"
+    },
+    {
+      "id": "kari-2027-1h-postdoc",
+      "org": "항우연",
+      "orgGroup": "우주",
+      "title": "한국항공우주연구원 2027년도 상반기 박사후연구원 채용공고",
+      "position": "[A3 위성활용연구팀] 지구관측위성 영상 처리·분석, 위성영상 활용 / [A4] 위성정보 활용 시스템·AI",
+      "employment": "박사후연구원",
+      "education": "박사 (학위 취득 후 5년 이내), A3: 원격탐사·공간정보공학·지리정보학·인공지능",
+      "deadline": "2026-12-30",
+      "posted": "2026-12-15",
+      "url": "https://kari.applyin.co.kr/jobs/23969",
+      "keywords": [
+        "원격탐사",
+        "위성",
+        "공간정보"
+      ],
+      "note": "12/30 14:00 마감. 전체 14명 중 A3·A4 각 1명. 2027.2.1~2028.1.31(갱신 가능)",
+      "verified": true,
+      "addedAt": "2026-12-15T14:50"
+    },
+    {
+      "id": "weatherpia-2026-12-research",
+      "org": "웨더피아",
+      "orgGroup": "민간기업",
+      "title": "웨더피아 전문연구요원 인재채용",
+      "position": "AI 카메라·위성영상 기반 기후변화 감시 기술 R&D, 기상·기후·환경 빅데이터 AI 예측",
+      "employment": "정규직(전문연구요원)",
+      "education": "이공계 석사 필수(현역 대상), 보충역은 학사 가능",
+      "deadline": "2026-12-31",
+      "posted": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55607793",
+      "keywords": [
+        "위성"
+      ],
+      "note": "군미필 전문연구요원 전용, 최대 2명. 채용 시 조기 마감. 서울 영등포구",
+      "verified": true,
+      "addedAt": "2026-12-15T14:50"
+    },
+    {
+      "id": "kriso-2026-12-ocean-ai",
+      "org": "선박해양플랜트연구소",
+      "orgGroup": "해양",
+      "title": "육아휴직 대체인력(계약직연구·행정원) 공개채용",
+      "position": "계약직연구원: 인공지능 기반 해양데이터 활용 기술 개발",
+      "employment": "계약직",
+      "education": "분야별 상이(학사·석사·박사), 공고문 확인",
+      "deadline": "2026-12-28",
+      "posted": "2026-12-14",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308061",
+      "keywords": [
+        "해양환경"
+      ],
+      "note": "대전, 육아휴직 대체. 위성·원격탐사 포함 여부는 직무기술서 확인 필요",
+      "verified": true,
+      "addedAt": "2026-12-15T14:50"
     }
   ]
 }
