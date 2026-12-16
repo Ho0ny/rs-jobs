@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRun": "2026-12-15T14:50",
+    "lastRun": "2026-12-16T16:55",
     "added": 3,
-    "checked": 24,
-    "note": "한국기상학회 접속 불가(인증서 오류)"
+    "checked": 28,
+    "note": "기상학회 접속 불가, 국토지리정보원·해양조사협회 게시판 미확인"
   },
   "postings": [
     {
@@ -1063,16 +1063,16 @@
       "org": "국립농업과학원",
       "orgGroup": "농림·환경",
       "title": "2027년도 제1차 국립농업과학원 전문연구원(박사후,기간제) 채용 공고",
-      "position": "전문연구원(박사후) 23명 — 세부 분야는 공고문 확인",
+      "position": "전문연구원(박사후) 4명 (재공고) — 세부 과제는 공고문 확인",
       "employment": "박사후연구원",
       "education": "관련분야 박사학위 취득(예정)자",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-18",
       "posted": "2026-12-04",
-      "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401346&searchJobsecode=020&selMenuNo=400&menuNo=400",
+      "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402152&searchJobsecode=020&selMenuNo=400&menuNo=400",
       "keywords": [
         "원격탐사"
       ],
-      "note": "전주·완주. 접수 12.9~12.11 이메일. 농업환경·위성 분야 포함 여부 첨부 확인 필요",
+      "note": "재공고(12/15 정정), 접수 12.16~12.18 이메일. 위성·원격탐사 과제 포함 여부는 첨부 확인 필요",
       "verified": true,
       "addedAt": "2026-12-08T09:59"
     },
@@ -1376,6 +1376,70 @@
       "note": "대전, 육아휴직 대체. 위성·원격탐사 포함 여부는 직무기술서 확인 필요",
       "verified": true,
       "addedAt": "2026-12-15T14:50"
+    },
+    {
+      "id": "haebom-2026-12-ocean-rs",
+      "org": "해봄데이터",
+      "orgGroup": "민간기업",
+      "title": "해봄데이터(주) 해양·환경 분야 석·박사급 연구·R&D 전문인력 채용",
+      "position": "블루카본 중심 해양·환경 연구, 원격탐사 활용 데이터 분석·정책 조사",
+      "employment": "정규직",
+      "education": "석사 이상 (2027년 2월 학위 취득 예정자 포함)",
+      "deadline": "2027-01-14",
+      "posted": "2026-12-15",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848261",
+      "keywords": [
+        "원격탐사",
+        "위성",
+        "해양환경",
+        "공간정보",
+        "GIS",
+        "드론"
+      ],
+      "note": "서울 금천구, 수습 3개월. 원격탐사·공간정보 전공 명시, 경력무관. 이메일 접수",
+      "verified": true,
+      "addedAt": "2026-12-16T16:55"
+    },
+    {
+      "id": "iremtech-2026-12-geo-sat",
+      "org": "아이렘기술개발",
+      "orgGroup": "민간기업",
+      "title": "공간정보, 위성, 해양 관련 연구원 모집",
+      "position": "기업부설연구소 연구원: 공간정보 데이터 분석, 위성·드론 영상 처리 및 분석",
+      "employment": "정규직",
+      "education": "석사 이상 (졸업예정자 가능), 신입·경력",
+      "deadline": "2027-02-14",
+      "posted": "2026-12-16",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853691",
+      "keywords": [
+        "위성",
+        "원격탐사",
+        "공간정보",
+        "드론",
+        "해양환경"
+      ],
+      "note": "부산 해운대구, 수습 3개월. 해양학·지리학·공간정보공학 전공 우대",
+      "verified": true,
+      "addedAt": "2026-12-16T16:55"
+    },
+    {
+      "id": "ictway-2026-12-gis-db",
+      "org": "아이씨티웨이",
+      "orgGroup": "민간기업",
+      "title": "아이씨티웨이(주) GIS·공간정보 데이터 구축 담당자 채용",
+      "position": "GIS 공간정보 데이터 수집·가공·품질검수, 공간DB 구축",
+      "employment": "정규직",
+      "education": "대졸(4년) 이상, 경력무관",
+      "deadline": "",
+      "posted": "2026-12-11",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815549",
+      "keywords": [
+        "GIS",
+        "공간정보"
+      ],
+      "note": "채용시 마감. 서울 구로구. 석사 요건 아님, QGIS·SQL·Python 경험 우대",
+      "verified": true,
+      "addedAt": "2026-12-16T16:55"
     }
   ]
 }
