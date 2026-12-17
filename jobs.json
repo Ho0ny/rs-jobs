@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRun": "2026-12-16T16:55",
-    "added": 3,
-    "checked": 28,
-    "note": "기상학회 접속 불가, 국토지리정보원·해양조사협회 게시판 미확인"
+    "lastRun": "2026-12-17T09:38",
+    "added": 4,
+    "checked": 20,
+    "note": "나라일터 접속 끊김(일부만 확인), 국토지리정보원·해양조사원 등 게시판 미확인"
   },
   "postings": [
     {
@@ -1440,6 +1440,87 @@
       "note": "채용시 마감. 서울 구로구. 석사 요건 아님, QGIS·SQL·Python 경험 우대",
       "verified": true,
       "addedAt": "2026-12-16T16:55"
+    },
+    {
+      "id": "cni-2026-12-gis-1month",
+      "org": "충남연구원",
+      "orgGroup": "국토·공간",
+      "title": "충남연구원 AI혁신성장연구실 기간제 근로자(1개월) 모집(1명)",
+      "position": "연구원(학사): 지리정보체계(GIS) 분석, 연구자료 조사, 보고서 작성",
+      "employment": "계약직",
+      "education": "대졸(4년) 이상, 경력무관",
+      "deadline": "2026-12-21",
+      "posted": "2026-12-16",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55862022",
+      "keywords": [
+        "GIS",
+        "공간정보"
+      ],
+      "note": "1개월 단기(2027.1.1~1.31), 1명. 충남 공주. 학사급, GIS·CAD 능통자 우대. 고용24 공고",
+      "verified": true,
+      "addedAt": "2026-12-17T09:38"
+    },
+    {
+      "id": "kangsan-2026-12-gis-db",
+      "org": "강산지리정보",
+      "orgGroup": "민간기업",
+      "title": "지리정보 및 GIS DB 구축 경력 및 신입 채용",
+      "position": "위성영상·로드뷰 확인, 지리정보 프로그램 자료 입력·데이터 정리",
+      "employment": "정규직/계약직",
+      "education": "초대졸 이상, 경력무관",
+      "deadline": "2027-01-14",
+      "posted": "2026-12-15",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845932",
+      "keywords": [
+        "GIS",
+        "공간정보",
+        "위성"
+      ],
+      "note": "경기 의정부, 1명, 수습 6개월. 자료 입력 위주, 석사 요건 아님",
+      "verified": true,
+      "addedAt": "2026-12-17T09:38"
+    },
+    {
+      "id": "starmata-2026-12-hdmap",
+      "org": "스타마타",
+      "orgGroup": "민간기업",
+      "title": "정밀도로지도 데이터 가공·검수 및 3D 모델링 신규 채용",
+      "position": "정밀도로지도 편집·검수, 포인트클라우드 가공, 3D 모델링, MMS 계측 보조",
+      "employment": "정규직/계약직",
+      "education": "대졸(4년) 이상, 경력무관",
+      "deadline": "2027-01-14",
+      "posted": "2026-12-15",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846672",
+      "keywords": [
+        "LiDAR",
+        "공간정보",
+        "측량",
+        "GIS"
+      ],
+      "note": "서울 강남구. 공간정보·측량 전공, LiDAR 처리 경험 우대. 석사 요건 아님",
+      "verified": true,
+      "addedAt": "2026-12-17T09:38"
+    },
+    {
+      "id": "gitt-2026-12-drone-survey",
+      "org": "지트",
+      "orgGroup": "민간기업",
+      "title": "측량 경력자 및 드론 운용 담당자 모집 (신입/경력)",
+      "position": "GIS 측량·내업, 드론 항공측량, LiDAR 데이터 취득·처리",
+      "employment": "정규직",
+      "education": "초대졸 이상, 경력무관",
+      "deadline": "2026-12-20",
+      "posted": "2026-10-21",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55351147",
+      "keywords": [
+        "드론",
+        "LiDAR",
+        "측량",
+        "GIS"
+      ],
+      "note": "강원 강릉, 연봉 3,293만, 수습 3개월. 석사 요건 아님, 측량·드론 자격증 우대",
+      "verified": true,
+      "addedAt": "2026-12-17T09:38"
     }
   ]
 }
