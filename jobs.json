@@ -24,7 +24,8 @@
       ],
       "note": "6개 직위 중 위성 관련은 B만. 등기우편·방문접수만 가능",
       "verified": true,
-      "addedAt": "2026-11-02T20:30"
+      "addedAt": "2026-11-02T20:30",
+      "priority": 1
     },
     {
       "id": "kari-2026-q4-kps",
@@ -42,7 +43,8 @@
       ],
       "note": "위성항법 분야라 원격탐사와는 간접 관련. 2027-01-01 임용, 대전",
       "verified": true,
-      "addedAt": "2026-11-02T20:30"
+      "addedAt": "2026-11-02T20:30",
+      "priority": 1
     },
     {
       "id": "kari-2026-q4-special-a1",
@@ -60,7 +62,8 @@
       ],
       "note": "직무 분야가 첨부 이미지에만 있음. 원격탐사 관련인지 원문 확인",
       "verified": true,
-      "addedAt": "2026-11-02T20:30"
+      "addedAt": "2026-11-02T20:30",
+      "priority": 1
     },
     {
       "id": "kasi-2026-2-research",
@@ -78,7 +81,8 @@
       ],
       "note": "마감 11-05 15:00. 모집 분야가 첨부파일에만 있음",
       "verified": true,
-      "addedAt": "2026-11-02T20:30"
+      "addedAt": "2026-11-02T20:30",
+      "priority": 1
     },
     {
       "id": "kasi-2026-5-contract",
@@ -96,7 +100,8 @@
       ],
       "note": "마감 11-13 15:00. 모집 분야가 첨부파일에만 있음",
       "verified": true,
-      "addedAt": "2026-11-02T20:30"
+      "addedAt": "2026-11-02T20:30",
+      "priority": 1
     },
     {
       "id": "khra-2026-4-qc",
@@ -115,7 +120,8 @@
       ],
       "note": "원격탐사·LiDAR는 본문에 명시되지 않음",
       "verified": true,
-      "addedAt": "2026-11-02T20:30"
+      "addedAt": "2026-11-02T20:30",
+      "priority": 1
     },
     {
       "id": "khra-2026-4-hydro",
@@ -134,7 +140,8 @@
       ],
       "note": "수로측량 중심. 석사 이상에게는 직급이 낮은 편",
       "verified": true,
-      "addedAt": "2026-11-02T20:30"
+      "addedAt": "2026-11-02T20:30",
+      "priority": 1
     },
     {
       "id": "krc-nongji-gis-2026",
@@ -153,7 +160,8 @@
       ],
       "note": "나주 근무, 계약 ~2027-12-31. 11/5 16:00 마감",
       "verified": true,
-      "addedAt": "2026-11-02T21:40"
+      "addedAt": "2026-11-02T21:40",
+      "priority": 1
     },
     {
       "id": "siqms-2026-4th-gigan",
@@ -172,7 +180,8 @@
       ],
       "note": "석사 요건 없음, 자격증 필수. 서울·경기 근무",
       "verified": true,
-      "addedAt": "2026-11-02T21:40"
+      "addedAt": "2026-11-02T21:40",
+      "priority": 1
     },
     {
       "id": "nifos-wildfire-gigan-2026",
@@ -191,7 +200,8 @@
       ],
       "note": "10개월, 월 310만(박사)/243.5만(석사). 이메일 접수 11/2~11/13",
       "verified": true,
-      "addedAt": "2026-11-02T21:40"
+      "addedAt": "2026-11-02T21:40",
+      "priority": 1
     },
     {
       "id": "nifos-msphd-3rd-2026",
@@ -209,7 +219,8 @@
       ],
       "note": "오늘(11/2) 마감. 분야는 첨부에만 있음",
       "verified": true,
-      "addedAt": "2026-11-02T21:40"
+      "addedAt": "2026-11-02T21:40",
+      "priority": 1
     },
     {
       "id": "mof-ilban-imgije-3-gihu",
@@ -228,7 +239,8 @@
       ],
       "note": "부산. 접수 11/5~11/9 등기우편. 위성자료 활용 여부는 첨부 hwp 확인",
       "verified": true,
-      "addedAt": "2026-11-02T21:40"
+      "addedAt": "2026-11-02T21:40",
+      "priority": 1
     },
     {
       "id": "chungnam-imgije-drone-8th",
@@ -246,7 +258,8 @@
       ],
       "note": "접수 11/2~11/4 우편·방문. 석사 요건 아님",
       "verified": true,
-      "addedAt": "2026-11-02T21:40"
+      "addedAt": "2026-11-02T21:40",
+      "priority": 1
     },
     {
       "id": "kiost-26-03-07-contract",
@@ -264,7 +277,8 @@
       ],
       "note": "NCS 건설·기계·전기전자·환경·연구. 원격탐사 관련 여부 미확인, 첨부에서 확인 필요",
       "verified": true,
-      "addedAt": "2026-11-04T08:21"
+      "addedAt": "2026-11-04T08:21",
+      "priority": 1
     },
     {
       "id": "lx-2026-2h-geoai-prof",
@@ -302,7 +316,8 @@
       ],
       "note": "세종 근무. 서류-면접. 7개 분야 중 공간정보 및 교통 분야 해당",
       "verified": true,
-      "addedAt": "2026-11-08T13:41"
+      "addedAt": "2026-11-08T13:41",
+      "priority": 1
     },
     {
       "id": "kmit-2026-11-ocean-sat",
@@ -568,7 +583,8 @@
       ],
       "note": "접수 11.13~11.26. 원격탐사·위성 관련 분야 포함 여부는 직무기술서 확인 필요",
       "verified": true,
-      "addedAt": "2026-11-11T22:09"
+      "addedAt": "2026-11-11T22:09",
+      "priority": 1
     },
     {
       "id": "nier-2026-2h-researcher",
@@ -586,7 +602,8 @@
       ],
       "note": "사람인 '원격탐사' 검색에 매칭됨. 이메일 접수. 세부 분야는 공고문 확인",
       "verified": true,
-      "addedAt": "2026-11-11T22:09"
+      "addedAt": "2026-11-11T22:09",
+      "priority": 1
     },
     {
       "id": "telepix-2026-fde",
@@ -644,7 +661,8 @@
       ],
       "note": "9급 상당 경력경쟁. 접수 11/16~11/26, 이메일·등기 접수. 근무지 수원",
       "verified": true,
-      "addedAt": "2026-11-16T15:21"
+      "addedAt": "2026-11-16T15:21",
+      "priority": 1
     },
     {
       "id": "geostory-2026-geoai-semantic",
@@ -830,7 +848,8 @@
       ],
       "note": "우체국 등기우편 접수 11/30~12/3(소인). 연구원 6명(정규1·기간제5). 문의 052-928-8052. 울산",
       "verified": true,
-      "addedAt": "2026-11-26T16:40"
+      "addedAt": "2026-11-26T16:40",
+      "priority": 1
     },
     {
       "id": "ngii-2026-11-cadastral",
@@ -867,7 +886,8 @@
       ],
       "note": "경기, 체험형. 사람인 접수. 공고일 기준 고용보험 가입 중이면 불가",
       "verified": true,
-      "addedAt": "2026-11-26T17:20"
+      "addedAt": "2026-11-26T17:20",
+      "priority": 1
     },
     {
       "id": "kopri-2026-11-postdoc-rs",
@@ -942,7 +962,8 @@
       ],
       "note": "재공고(12.11~12.28 14:00). 세종 근무, 접수 recruit.auri.re.kr",
       "verified": true,
-      "addedAt": "2026-12-01T14:33"
+      "addedAt": "2026-12-01T14:33",
+      "priority": 1
     },
     {
       "id": "kasi-2027a-postdoc",
@@ -1056,7 +1077,8 @@
       ],
       "note": "서울·경기, 16명(전 분야), 휴직대체 포함",
       "verified": true,
-      "addedAt": "2026-12-08T09:59"
+      "addedAt": "2026-12-08T09:59",
+      "priority": 1
     },
     {
       "id": "naas-2027-1-postdoc",
@@ -1156,7 +1178,8 @@
       ],
       "note": "마감 임박(12/11). 경력 3년 필수. GIS 분야 고용형태는 공고문 확인. 접수 kamco.saramin.co.kr",
       "verified": true,
-      "addedAt": "2026-12-10T10:05"
+      "addedAt": "2026-12-10T10:05",
+      "priority": 1
     },
     {
       "id": "kmit-2026-12-ocean",
@@ -1375,7 +1398,8 @@
       ],
       "note": "대전, 육아휴직 대체. 위성·원격탐사 포함 여부는 직무기술서 확인 필요",
       "verified": true,
-      "addedAt": "2026-12-15T14:50"
+      "addedAt": "2026-12-15T14:50",
+      "priority": 1
     },
     {
       "id": "haebom-2026-12-ocean-rs",
@@ -1458,7 +1482,8 @@
       ],
       "note": "1개월 단기(2027.1.1~1.31), 1명. 충남 공주. 학사급, GIS·CAD 능통자 우대. 고용24 공고",
       "verified": true,
-      "addedAt": "2026-12-17T09:38"
+      "addedAt": "2026-12-17T09:38",
+      "priority": 1
     },
     {
       "id": "kangsan-2026-12-gis-db",
@@ -1541,6 +1566,58 @@
       "note": "경기 고양시 덕양구; 측량및지형공간정보기사·해양환경기사 우대; 석사 요건 아님",
       "verified": true,
       "addedAt": "2026-12-18T09:45"
+    },
+    {
+      "id": "kriso-2026-2h-regular",
+      "org": "선박해양플랜트연구소",
+      "orgGroup": "해양",
+      "title": "2026년 하반기 정규직(연구직, 기술직, 행정직) 및 무기계약직(관리원) 공개채용",
+      "position": "연구직(선임급·원급), 기술직(원급), 행정직, 관리원 — 15명. 세부 분야는 직무기술서 PDF 확인",
+      "employment": "정규직",
+      "education": "대졸·석사·박사 (원급은 석사 지원 가능)",
+      "deadline": "2026-12-28",
+      "posted": "2026-12-14",
+      "url": "https://kriso.recruiter.co.kr/career/jobs/136853",
+      "keywords": [
+        "해양환경"
+      ],
+      "note": "출연연 정규직. 원급: 서류→필기→직무능력 발표→면접. 원격탐사·해양데이터 분야가 있는지는 직무기술서 확인 필요. 제26-08~11호 중복지원 불가",
+      "verified": true,
+      "addedAt": "2026-12-18T15:30"
+    },
+    {
+      "id": "kriso-2026-2h-nonregular",
+      "org": "선박해양플랜트연구소",
+      "orgGroup": "해양",
+      "title": "2026년 하반기 비정규직(연수연구원, 계약직연구원) 공개채용",
+      "position": "박사후·석사후 연수연구원, 계약직연구원 — 13명. 세부 분야는 직무기술서 PDF 확인",
+      "employment": "계약직",
+      "education": "석사·박사 (석사후 연수연구원: 석사 취득 5년 이내, 박사과정 재학·수료자 불가)",
+      "deadline": "2026-12-28",
+      "posted": "2026-12-14",
+      "url": "https://kriso.recruiter.co.kr/career/jobs/137293",
+      "keywords": [
+        "해양환경"
+      ],
+      "note": "대전·부산·울산·강원·전남. 원격탐사·해양데이터 분야 여부는 직무기술서 확인 필요. 제26-08~11호 중복지원 불가",
+      "verified": true,
+      "addedAt": "2026-12-18T15:30"
+    },
+    {
+      "id": "kmi-2027-1-msc-regular",
+      "org": "한국해양수산개발원",
+      "orgGroup": "해양",
+      "title": "2027년 한국해양수산개발원 제1차 정규직 연구직(석사) 채용 공고",
+      "position": "연구직(석사) 2명 — 해운물류·해사 등 (직무설명자료 확인)",
+      "employment": "정규직",
+      "education": "석사 (취득예정자 포함)",
+      "deadline": "2027-01-07",
+      "posted": "2026-12-16",
+      "url": "https://kmi.recruiter.co.kr/career/jobs/137655",
+      "keywords": [],
+      "note": "부산. 원격탐사 직무는 아니지만 북극항로·해운물류 경험과 맞닿은 석사 정규직. 서류(논문실적 포함)→논술→석사논문 발표 면접→경험 면접. 1.7 13:00 마감",
+      "verified": true,
+      "addedAt": "2026-12-18T15:30"
     }
   ]
 }

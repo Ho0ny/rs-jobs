@@ -111,6 +111,8 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid 
 .meta { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font-size: 0.78rem; color: var(--muted); }
 .org { font-weight: 600; color: var(--fg); }
 .new { font-family: var(--font-data); font-size: 0.68rem; letter-spacing: 0.04em; color: var(--surface); background: var(--urgent); padding: 0 6px; border-radius: 4px; }
+.prio { font-size: 0.68rem; font-weight: 600; color: var(--surface); background: var(--accent); padding: 0 6px; border-radius: 4px; }
+.card.prio-card { border-left: 3px solid var(--accent); }
 .unv { font-size: 0.7rem; border: 1px dashed var(--muted); padding: 0 5px; border-radius: 4px; }
 .title { font-weight: 600; font-size: 0.98rem; line-height: 1.4; overflow-wrap: anywhere; }
 .title a { color: inherit; text-decoration: none; }
@@ -159,6 +161,7 @@ footer { color: var(--muted); font-size: 0.78rem; padding-block: 0 30px; }
   <div class="bar">
     <div class="tabs" role="group" aria-label="상태">
       <button id="tab-all" data-tab="all" aria-pressed="true">진행 중<span class="n"></span></button>
+      <button id="tab-prio" data-tab="prio" aria-pressed="false" title="출연연·공공기관·연구직 공무원의 원격탐사·공간정보 직무 중 석사 이하 지원 가능">1순위<span class="n"></span></button>
       <button id="tab-star" data-tab="star" aria-pressed="false">관심<span class="n"></span></button>
       <button id="tab-applied" data-tab="applied" aria-pressed="false">지원함<span class="n"></span></button>
       <button id="tab-closed" data-tab="closed" aria-pressed="false">마감<span class="n"></span></button>
@@ -238,11 +241,11 @@ function classify(p) {
 function render() {
   const all = state.postings;
   const q = state.q.trim().toLowerCase();
-  const counts = { all: 0, star: 0, applied: 0, closed: 0, hidden: 0 };
+  const counts = { all: 0, prio: 0, star: 0, applied: 0, closed: 0, hidden: 0 };
   let urgent = 0, fresh = 0;
   for (const p of all) {
     const c = classify(p), m = state.marks[p.id];
-    if (c === "open") { counts.all++; const d = daysLeft(p.deadline); if (d !== null && d <= 7) urgent++; if (isNew(p)) fresh++; }
+    if (c === "open") { counts.all++; if (p.priority === 1) counts.prio++; const d = daysLeft(p.deadline); if (d !== null && d <= 7) urgent++; if (isNew(p)) fresh++; }
     if (c === "closed") counts.closed++;
     if (c === "hidden") counts.hidden++;
     if (m === "star") counts.star++;
@@ -260,6 +263,7 @@ function render() {
   let rows = all.filter((p) => {
     const c = classify(p), m = state.marks[p.id];
     if (state.tab === "all" && c !== "open") return false;
+    if (state.tab === "prio" && (c !== "open" || p.priority !== 1)) return false;
     if (state.tab === "closed" && c !== "closed") return false;
     if (state.tab === "hidden" && c !== "hidden") return false;
     if ((state.tab === "star" || state.tab === "applied") && m !== state.tab) return false;
@@ -271,6 +275,8 @@ function render() {
   rows.sort((a, b) => {
     const da = daysLeft(a.deadline), dbb = daysLeft(b.deadline);
     if (state.tab === "closed") return (dbb ?? 0) - (da ?? 0);
+    const pa = a.priority === 1 ? 0 : 1, pb = b.priority === 1 ? 0 : 1;
+    if (pa !== pb) return pa - pb;
     return (da ?? 9999) - (dbb ?? 9999);
   });
 
@@ -298,10 +304,11 @@ function card(p) {
     onclick: () => setMark(p.id, m === key ? null : key),
   }, label);
 
-  return el("article", { class: "card" + (m === "hidden" ? " hidden-mark" : "") },
+  return el("article", { class: "card" + (p.priority === 1 ? " prio-card" : "") + (m === "hidden" ? " hidden-mark" : "") },
     el("div", { class: cls, "aria-label": "마감까지" }, el("b", {}, big), el("small", {}, small)),
     el("div", { class: "body" },
       el("div", { class: "meta" },
+        p.priority === 1 ? el("span", { class: "prio", title: "출연연·공공기관 원격탐사 직무 (석사 지원 가능)" }, "1순위") : null,
         el("span", { class: "org" }, p.org),
         el("span", {}, "· " + [p.employment, p.education].filter(Boolean).join(" · ")),
         isNew(p) && classify(p) === "open" ? el("span", { class: "new" }, "NEW") : null,
