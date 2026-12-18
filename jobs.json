@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRun": "2026-12-17T09:38",
-    "added": 4,
-    "checked": 20,
-    "note": "나라일터 접속 끊김(일부만 확인), 국토지리정보원·해양조사원 등 게시판 미확인"
+    "lastRun": "2026-12-18T09:45",
+    "added": 1,
+    "checked": 8,
+    "note": "항우연·KIOST 등 SPA 미확인, 한화·KAI·해양조사원 등 게시판 미확인"
   },
   "postings": [
     {
@@ -1521,6 +1521,26 @@
       "note": "강원 강릉, 연봉 3,293만, 수습 3개월. 석사 요건 아님, 측량·드론 자격증 우대",
       "verified": true,
       "addedAt": "2026-12-17T09:38"
+    },
+    {
+      "id": "tridi-2026-12-survey-drone",
+      "org": "트라이디",
+      "orgGroup": "민간기업",
+      "title": "공공측량, 해양측량, 드론측량 신입 및 경력직 사원 모집합니다",
+      "position": "공공·해양·지하시설물·드론측량 (현장 취득자료 후처리·납품)",
+      "employment": "정규직",
+      "education": "초대졸 이상 (신입 가능)",
+      "deadline": "2027-02-15",
+      "posted": "2026-12-17",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865179",
+      "keywords": [
+        "측량",
+        "드론",
+        "공간정보"
+      ],
+      "note": "경기 고양시 덕양구; 측량및지형공간정보기사·해양환경기사 우대; 석사 요건 아님",
+      "verified": true,
+      "addedAt": "2026-12-18T09:45"
     }
   ]
 }
